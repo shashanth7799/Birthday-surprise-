@@ -1,0 +1,317 @@
+<!DOCTYPE html>    
+
+<html lang="en">    
+
+<head>    
+
+<meta charset="UTF-8">    
+
+<title>For Chaturya ❤️</title>    
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">    
+
+<style>    
+
+body{    
+
+  margin:0;    
+
+  font-family:'Patrick Hand', cursive;    
+
+  background:linear-gradient(135deg,#ffe0eb,#fff5fa);    
+
+  text-align:center;    
+
+  overflow-x:hidden;    
+
+}    
+
+.page{    
+
+  display:none;    
+
+  padding:30px;    
+
+  min-height:100vh;    
+
+}    
+
+.page.active{display:block;}    
+
+button{    
+
+  padding:14px 28px;    
+
+  font-size:20px;    
+
+  border:none;    
+
+  border-radius:30px;    
+
+  background:#ff6fa5;    
+
+  color:white;    
+
+  cursor:pointer;    
+
+  margin-top:25px;    
+
+  box-shadow:0 6px 18px rgba(255,111,165,0.4);    
+
+}    
+
+h1,h2,p{color:#444;}    
+
+.note{    
+
+  text-align:left;    
+
+  max-width:800px;    
+
+  margin:auto;    
+
+  background:#ffffffdd;    
+
+  padding:35px;    
+
+  border-radius:25px;    
+
+  box-shadow:0 0 30px rgba(255,105,180,0.25);    
+
+  line-height:1.9;    
+
+  font-size:19px;    
+
+}    
+
+.typing{ white-space:pre-wrap; }    
+
+.gif{    
+
+  width:180px;    
+
+  margin:20px auto;    
+
+}    
+
+.heart{    
+
+  position:fixed;    
+
+  bottom:0;    
+
+  font-size:26px;    
+
+  animation:float 5s linear infinite;    
+
+}    
+
+@keyframes float{    
+
+  0%{transform:translateY(0);opacity:1;}    
+
+  100%{transform:translateY(-100vh);opacity:0;}    
+
+}    
+
+</style>    
+
+</head>    
+
+<body>    
+
+<!-- PAGE 1 -->    
+
+<div class="page active">    
+
+  <img class="gif" src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif">    
+
+  <h2>A little surprise for someone very special 🧸</h2>    
+
+  <button onclick="nextPage()">Click here 💝</button>    
+
+</div>    
+
+<!-- PAGE 2 (SENTENCE ADDED BACK) -->    
+
+<div class="page">    
+
+  <img class="gif" src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">    
+
+  <h1>This is for you, Chaturya 💕</h1>    
+
+  <p>Made with love, patience, and my whole heart</p>    
+
+  <button onclick="nextPage()">Click here 🌸</button>    
+
+</div>    
+
+<!-- PAGE 3 NOTE -->    
+
+<div class="page">    
+
+  <h1>💌 From My Heart to You</h1>    
+
+  <div class="note">    
+
+    <div id="typingText" class="typing"></div>    
+
+  </div>    
+
+  <button onclick="nextPage()">Click here 💍</button>    
+
+</div>    
+
+<!-- PAGE 4 : MARRY ME + CAT GIF -->    
+
+<div class="page">    
+
+  <img class="gif" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif">    
+
+  <h1>💍 Will you marry me, Chaturya?</h1>    
+
+  <button onclick="nextPage()">YES 💖</button>    
+
+  <button onclick="nextPage()">YES 🥹</button>    
+
+</div>    
+
+<!-- PAGE 5 : AFTER YES – TEDDY WITH HEART -->    
+
+<div class="page">    
+
+  <img class="gif" src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">    
+
+  <h1>🤗💞 I knew you would say YES 💞🤗</h1>    
+
+  <button onclick="nextPage()">Click here 🎂</button>    
+
+</div>    
+
+<!-- PAGE 6 : FINAL – CAT KISSING GIF + LOVE NOTE + BACK BUTTON -->    
+
+<div class="page" id="finalPage">    
+
+  <img class="gif" src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">    
+
+  <h1>🎉 HAPPY BIRTHDAY CHATURYA 🎉</h1>    
+
+  <h2>I love you so much ❤️💖💗💞💘</h2>    
+
+  <p style="font-family:'Patrick Hand', cursive; font-size:17px; line-height:1.6; color:#333; margin-top:15px;">
+
+  Chaturya, my love, every moment with you has been a treasure.  
+
+  Your smile lights up my world, your laughter warms my soul.  
+
+  I am so grateful for every memory, every hug, every time we’ve grown together.  
+
+  My heart beats for you alone, and I promise to love you more each day.  
+
+  You are my forever, my happiness, my everything.  
+
+  Today, tomorrow, and always – my love belongs to you completely.  
+
+  Thank you for being my sunshine, my comfort, and my reason to smile.  
+
+  I love you endlessly and wish your birthday is filled with all the joy you bring into my life.
+
+  </p>
+
+  <button onclick="goBack()">⬅️ Go Back</button>
+
+</div>    
+
+<script>    
+
+let pages=document.querySelectorAll('.page');    
+
+let index=0;    
+
+function nextPage(){    
+
+  pages[index].classList.remove('active');    
+
+  index++;    
+
+  pages[index].classList.add('active');    
+
+}    
+
+function goBack(){    
+
+  pages[index].classList.remove('active');    
+
+  index = 0;    
+
+  pages[index].classList.add('active');    
+
+}    
+
+const text=`Happy Birthday, Chaturya ❤️    
+
+Today is not just your birthday. Today is a reminder of how lucky I am that you exist in my life.    
+
+Somewhere in this huge world, you were born — and years later, you became the most important person in my heart.    
+
+These past three years with you have been a journey I will always be grateful for.    
+
+We laughed, we fought, we learned, and we grew.    
+
+Through everything, my love for you never changed.    
+
+I’m sorry for the moments I hurt you, the times I failed to understand you,    
+
+and the days I couldn’t be the person you needed.    
+
+None of it ever came from a lack of love.    
+
+Thank you for being with me for three beautiful years.    
+
+Thank you for choosing me.    
+
+Thank you for loving me.    
+
+Happy Birthday, my love.    
+
+I love you more than words ❤️`;    
+
+let i=0;    
+
+function typeEffect(){    
+
+  if(i<text.length){    
+
+    document.getElementById("typingText").innerHTML+=text.charAt(i);    
+
+    i++;    
+
+    setTimeout(typeEffect,18);    
+
+  }    
+
+}    
+
+typeEffect();    
+
+setInterval(()=>{    
+
+  let h=document.createElement('div');    
+
+  h.className='heart';    
+
+  h.style.left=Math.random()*100+'vw';    
+
+  h.innerHTML='💖';    
+
+  document.body.appendChild(h);    
+
+  setTimeout(()=>h.remove(),5000);    
+
+},220);    
+
+</script>    
+
+</body>    
+
+</html>
